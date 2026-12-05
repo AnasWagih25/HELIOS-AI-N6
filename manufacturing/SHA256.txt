@@ -1,0 +1,4 @@
+035e097065ce63c0187d10bc773c3e9ee10cb8dedc024198882bbf55cb52cf6a  hardware/Helios AI N6 - Final.kicad_pcb
+36bef5b83354de917b8dd9dbcc2fc87254ca5966ca74b8395e5eac348740cee4  manufacturing/Helios-AI-N6-Gerbers-and-drills.zip
+6b57005d63caba533b6e4b2153478156bed7f3edbc1aad38c1dc69612b980d68  manufacturing/Helios-JLCPCB-BOM.csv
+5ce60059a1e5db5be8753ac8efdd4e0845048b9b9e89b0161941e5f333cd3a90  manufacturing/Helios-JLCPCB-CPL.csv

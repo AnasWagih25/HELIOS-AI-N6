@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Neuro_N6_Rev_C") (type "KiCad") (uri "${KIPRJMOD}/libraries/Neuro_N6_Rev_C.pretty") (options "") (descr "Manufacturer-backed local footprints"))
+	(lib (name "Connector_Helios") (type "KiCad") (uri "${KIPRJMOD}/libraries/Helios_Interfaces.pretty") (options "") (descr "Exact Hirose FH12 port footprints"))
+)

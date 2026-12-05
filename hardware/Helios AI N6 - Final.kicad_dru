@@ -1,0 +1,17 @@
+(version 1)
+(rule "JLC published via drill to copper"
+  (condition "A.Type == 'Via'")
+  (constraint hole_clearance (min 0.20mm)))
+(rule "JLC through-hole pad hole to inner copper"
+  (condition "A.Type == 'Pad' && A.Hole_Size_X > 0 && (B.Layer != 'F.Cu' && B.Layer != 'B.Cu')")
+  (constraint hole_clearance (min 0.30mm)))
+(rule "JLC pad drill edge to pad drill edge screen"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'")
+  (constraint hole_to_hole (min 0.45mm)))
+(rule "JLC pad to track on general footprints"
+  (condition "A.Type == 'Pad' && B.Type == 'Track' && !A.memberOfFootprint('U2') && !A.memberOfFootprint('U3') && !A.memberOfFootprint('U4')")
+  (constraint clearance (min 0.10mm)))
+
+(rule "Taper copper to general footprint pads"
+  (condition "A.Type == 'Pad' && B.Type == 'Graphic' && !A.memberOfFootprint('U2') && !A.memberOfFootprint('U3') && !A.memberOfFootprint('U4')")
+  (constraint clearance (min 0.10mm)))

@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Neuro_N6_Rev_C") (type "KiCad") (uri "${KIPRJMOD}/libraries/Neuro_N6_Rev_C.kicad_sym") (options "") (descr "PDF-guided original Rev C symbols"))
+	(lib (name "PCB_Interfaces") (type "KiCad") (uri "${KIPRJMOD}/libraries/PCB_Interfaces.kicad_sym") (options "") (descr "Documented PCB interface additions"))
+	(lib (name "Helios_Audio") (type "KiCad") (uri "${KIPRJMOD}/libraries/Helios_Audio.kicad_sym") (options "") (descr "Helios audio codec"))
+)

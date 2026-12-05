@@ -1,0 +1,166 @@
+(footprint "Crystal_Abracon_ABS06_107_Reflow"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Abracon ABS06-107 reflow lands. Pads 0.75 x 1.40 mm with a 0.70 mm gap.")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(uuid "7274204a-2e8e-4354-823e-173ee84b1756")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Crystal_Abracon_ABS06_107_Reflow"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(uuid "a7490e4a-02b4-48d2-a422-2fc7f4dd4f94")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "73d8ce43-caab-4a96-a1c4-baaa820efabd")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5d6f1d3e-cba3-4468-af8a-95a2470c0485")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "KiLib_Generator" "crystal_resonator_oscillator"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "08e32003-baaa-44d3-bccc-7e619bcc6f4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 0.2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Adhes")
+		(uuid "82f7e798-9524-4b97-a6bf-a3621f4d2787")
+	)
+	(fp_rect
+		(start -1.5 -1.1)
+		(end 1.5 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "57ee5133-1768-45bc-97b9-39aea94aec56")
+	)
+	(fp_line
+		(start -1.26 -0.86)
+		(end -1.26 0.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "110fab55-cf15-428f-84f0-85082257feee")
+	)
+	(fp_line
+		(start -1.26 0.86)
+		(end 1.26 0.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d12c2965-db34-4457-a481-a8fc8d1a0341")
+	)
+	(fp_line
+		(start 1.26 -0.86)
+		(end -1.26 -0.86)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1a09b70f-b890-4f01-ae23-78636467280c")
+	)
+	(fp_poly
+		(pts
+			(xy 1 -0.6) (xy 1 0.6) (xy -0.7 0.6) (xy -1 0.3) (xy -1 -0.6)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c02fd98e-79ce-4a44-8f6c-47c93d1d54c7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "65ca0791-43b5-4e31-9355-e149c8119322")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.08)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.725 0)
+		(size 0.75 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "cedd4b35-d425-4688-8713-13cdeb3a59cd")
+	)
+	(pad "2" smd roundrect
+		(at 0.725 0)
+		(size 0.75 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "90f4a22c-7b3c-40f5-9f92-91b849d848b9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libraries/Assembly_Models.3dshapes/Crystal_2012_envelope.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
