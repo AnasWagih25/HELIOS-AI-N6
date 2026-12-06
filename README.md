@@ -1,6 +1,6 @@
 <h1 align="center">HELIOS AI N6</h1>
 <p align="center"><strong>An open hardware platform for embedded vision and on-device inference</strong><br>Designed by Anas Wagih</p>
-<p align="center"><a href="docs/Helios-AI-N6-Datasheet.pdf">Datasheet</a> · <a href="docs/Helios-AI-N6-Schematics.pdf">Schematics</a> · <a href="hardware/">KiCad sources</a> · <a href="manufacturing/">Manufacturing</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
+<p align="center"><a href="docs/Helios-AI-N6-Datasheet.pdf">Datasheet</a> · <a href="docs/Helios-AI-N6-Schematics.pdf">Schematics</a> · <a href="hardware/">KiCad sources</a> · <a href="manufacturing/">Manufacturing</a> · <a href="enclosure/">Enclosure</a> · <a href="LICENSE">CERN-OHL-S-2.0</a></p>
 
 <p align="center"><img src="images/helios-hero.png" alt="Helios AI N6 assembled board in perspective" width="680"></p>
 
@@ -36,10 +36,17 @@ IMX335 camera ── CSI-2 ──> STM32N657 ── RGB565 ──> LCD
 
 The assembly views come from the final datasheet. The exploded views show how the PCB, ICs, and connectors fit together. See the datasheet for mechanical drawings, connector orientation, and schematic context. [Component-level exploded view](images/exploded-packages.png)
 
+## Printable enclosure
+
+<a href="enclosure/"><img src="enclosure/renders/Helios-sunrise-single-colour.png" alt="Helios enclosure with a raised sunrise on the LCD service cover" width="580"></a>
+
+The 76 × 46 mm chassis accepts a passive lid or an external 25 mm fan lid. Separate service covers give access to both ribbon latches with the PCB installed. [Print files, renders and assembly guide](enclosure/)
+
 ## Project files
 
 | Folder | Contents |
 | --- | --- |
+| [enclosure/](enclosure/) | Printable case, mechanical CAD, editable scene, renders and fit inspection |
 | [hardware/](hardware/) | KiCad PCB, six schematic sheets, project rules and local CAD libraries |
 | [docs/](docs/) | Illustrated datasheet and schematic PDF exported from the released source |
 | [images/](images/) | Transparent assembly views |
