@@ -8,7 +8,7 @@
 | :---: | :---: |
 | ![Helios top assembly](images/assembled-top.png) | ![Helios bottom assembly](images/assembled-bottom.png) |
 
-**Compact hardware release** · Board 42acbbf6 · Datasheet Rev 03 · 157 placements across both faces.
+**Compact hardware release** · Board 175240c4 · Datasheet Rev 04 · 157 placements across both faces.
 
 ## What Helios does
 
@@ -55,6 +55,8 @@ The 64 × 43 × 16.8 mm case prints in two parts. Integral arms press RESET and 
 | [manufacturing/](manufacturing/) | Gerber and drill ZIP, BOM, placement CSV and order notes |
 
 Open [the KiCad project](hardware/Helios%20AI%20N6%20-%20Final.kicad_pro) in KiCad 10. For fabrication, use the manufacturing files together and review the supplier’s 8-layer production stack and assembly orientation. This release is intended for first articles. Link performance at the intended camera and USB rates, rail sequencing, and assembled-board thermal margins require hardware validation.
+
+The onboard LSM6DSL uses I²C address 0x6B. [Arduino motion driver and installation notes](firmware/arduino/)
 
 ## Programming
 
