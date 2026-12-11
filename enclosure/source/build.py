@@ -38,7 +38,7 @@ def scene(lid):
         # Keep the exterior roof continuous above CN2.
         op('cut',pad(-16.86,-19.65,11.2,9.0,.55,1.45,10))
         # Uniform camera opening centred on the 22-way FFC. Preserve the header web.
-        op('cut',pad(28.4,6.52,18.0,13.9,.45,-1,10))
+        op('cut',pad(30.15,6.52,14.5,14.3,.45,-1,10))
         from details import buttons, face_details
         buttons(op,pad)
         face_details(op,poly,pad)

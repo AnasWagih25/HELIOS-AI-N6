@@ -845,7 +845,7 @@
       "gauge": "Full width FFC through uniform canopy window",
       "shape": "box",
       "centre_mm": [
-        24,
+        28,
         -6.52,
         16.0
       ],
@@ -911,10 +911,10 @@
     }
   ],
   "camera_ribbon": {
-    "opening_width_mm": 13.9,
+    "opening_width_mm": 14.3,
     "FFC_end_max_width_mm": 11.55,
     "housing_max_width_mm": 13.15,
-    "nearest_post_bore_to_open_edge_mm": 1.105,
+    "nearest_post_bore_to_open_edge_mm": 0.905,
     "physical_test": false,
     "inboard_ribbon_path": "The 3.4 mm bend radius test from the inboard mouth intersects C99 and C101. Full seated cable fit is unverified.",
     "tested_seated_route": {
@@ -931,10 +931,11 @@
         "C101"
       ],
       "board_model": "J1 envelope"
-    }
+    },
+    "opening_depth_mm": 9.1
   },
   "print_sha256": {
-    "canopy.stl": "960db11faef0fdadafa90a60dd20697c14e002094be64887d6fba871ba37fff9",
+    "canopy.stl": "4f4b62cb5bd0eaa01526c157f32453811be31231e3e1b190f052d986768fb7a9",
     "cradle.stl": "07a419267c678d5a35c0d0cf4ab4e8112aad9421a8b3dd3c28af9e435f2aab97"
   },
   "plug_and_rounded_tip_component_checks": [
