@@ -44,7 +44,9 @@ Use the [board profile and feature coordinates](../docs/mechanical/), the [two-p
 
 The USB end is open between the face plates. A 13.50 × 7.50 mm rectangular gauge clears the case up to the socket face. The battery entry clears a 9.00 × 6.50 mm gauge up to the JST header, with more than 8 mm of straight travel outside the mouth. Cable overmoulds and strain reliefs vary.
 
-Approach the centre of the camera latch from the open right edge, angling your fingertip toward the middle of the bar. Turn the board over and approach the centre of the LCD latch from the open end of the underside recess. Lift the actuator with a fingernail, slide the flex parallel to the PCB and press the bar closed evenly. The [case fit report](fit.json) records clearance for a 16 mm diameter gauge following each angled approach, 5.50 mm above the PCB for the camera latch and 6.00 mm below for the LCD. All 157 fitted component meshes clear the case at rest. These are CAD checks. Verify seating, latch feel and print shrinkage with your cables on a first print.
+The straight camera opening is 13.90 mm wide. The maximum specified J1 housing width is 13.15 mm and the maximum mating ribbon width is 11.55 mm. The CAD gauges clear both edges of the canopy, and all 157 fitted components clear the assembled case at rest. The LCD latch still has 6.00 mm of vertical clearance below the board. [Hirose dimensions, pages 3–4](https://media.digikey.com/pdf/Data%20Sheets/Hirose%20PDFs/FH34S_DS.pdf) · [Fit report](fit.json)
+
+**Camera cable fit needs a hardware check.** In the board model the J1 ribbon mouth faces inward. A full-width ribbon following a 3.4 mm radius upward bend intersects C99 and C101 at board level. Check seating with the lid removed before assembly. If the ribbon bears on a component, stop before closing the latch. Actual fit with the supplied ST cable has not been demonstrated.
 
 [USB end](renders/usb-end.png) · [Battery entry](renders/battery-side.png) · [Camera latch](renders/camera-service.png) · [LCD latch](renders/display-service.png) · [Underside](renders/underside.png)
 

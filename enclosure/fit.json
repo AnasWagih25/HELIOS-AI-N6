@@ -825,21 +825,38 @@
       "pivot_z_mm": null
     },
     {
-      "gauge": "CSI centre fingertip approach",
-      "shape": "cylinder",
+      "gauge": "J1 housing projection including dimensional tolerance through lid",
+      "shape": "box",
       "centre_mm": [
-        27.0,
-        -5.8,
-        17.1
-      ],
-      "size_mm": [
-        16,
-        16,
+        25.52,
+        -6.52,
         15.8
       ],
+      "size_mm": [
+        3.8,
+        13.15,
+        3.0
+      ],
       "case_hits": [],
-      "dx_per_dz": 1.55,
-      "pivot_z_mm": 9.2
+      "dx_per_dz": 0,
+      "pivot_z_mm": null
+    },
+    {
+      "gauge": "Full width FFC through uniform canopy window",
+      "shape": "box",
+      "centre_mm": [
+        24,
+        -6.52,
+        16.0
+      ],
+      "size_mm": [
+        8.0,
+        11.55,
+        5.0
+      ],
+      "case_hits": [],
+      "dx_per_dz": 0,
+      "pivot_z_mm": null
     },
     {
       "gauge": "LCD centre fingertip approach",
@@ -893,6 +910,33 @@
       "pivot_z_mm": null
     }
   ],
+  "camera_ribbon": {
+    "opening_width_mm": 13.9,
+    "FFC_end_max_width_mm": 11.55,
+    "housing_max_width_mm": 13.15,
+    "nearest_post_bore_to_open_edge_mm": 1.105,
+    "physical_test": false,
+    "inboard_ribbon_path": "The 3.4 mm bend radius test from the inboard mouth intersects C99 and C101. Full seated cable fit is unverified.",
+    "tested_seated_route": {
+      "coordinates": "assembled enclosure mm, as used in case_access_gauges",
+      "cable_mouth_x_mm": 23.64,
+      "cable_centre_y_mm": -6.52,
+      "cable_plane_z_mm": 8.569,
+      "gauge_width_mm": 11.55,
+      "gauge_thickness_mm": 0.33,
+      "straight_run_outside_mouth_mm": 0.84,
+      "upward_bend_radius_mm": 3.4,
+      "component_intersections": [
+        "C99",
+        "C101"
+      ],
+      "board_model": "J1 envelope"
+    }
+  },
+  "print_sha256": {
+    "canopy.stl": "960db11faef0fdadafa90a60dd20697c14e002094be64887d6fba871ba37fff9",
+    "cradle.stl": "07a419267c678d5a35c0d0cf4ab4e8112aad9421a8b3dd3c28af9e435f2aab97"
+  },
   "plug_and_rounded_tip_component_checks": [
     {
       "reference": "USBC1",
@@ -925,21 +969,6 @@
       "other_component_hits": []
     },
     {
-      "reference": "J1",
-      "gauge": "round",
-      "center_mm": [
-        27.0,
-        -5.8,
-        17.1
-      ],
-      "size_mm": [
-        16,
-        16,
-        16
-      ],
-      "other_component_hits": []
-    },
-    {
       "reference": "J2",
       "gauge": "round",
       "center_mm": [
@@ -954,32 +983,5 @@
       ],
       "other_component_hits": []
     }
-  ],
-  "camera_rounded_fingertip_sweep": {
-    "diameter_mm": 16,
-    "end_centre_mm": [
-      33.2,
-      -6.52,
-      14.2
-    ],
-    "start_offset_from_end_mm": [
-      14,
-      0,
-      8
-    ],
-    "contact_refs": [
-      "J1"
-    ],
-    "case_and_other_board_hits": []
-  },
-  "camera_mount_clearance": {
-    "nearest_mount": "MH3",
-    "centre_to_recess_mm": 2.855,
-    "bore_edge_to_recess_mm": 1.855,
-    "boss_outer_edge_to_recess_mm": 0.305
-  },
-  "print_sha256": {
-    "canopy.stl": "b342f9b8bb34956bf974256b10f77ed269361def50c83e446d0e98fd3ba52eea",
-    "cradle.stl": "07a419267c678d5a35c0d0cf4ab4e8112aad9421a8b3dd3c28af9e435f2aab97"
-  }
+  ]
 }

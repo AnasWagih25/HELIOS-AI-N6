@@ -37,11 +37,8 @@ def scene(lid):
         # Side-entry JST PH mates toward the negative-Y rail in print coordinates.
         # Keep the exterior roof continuous above CN2.
         op('cut',pad(-16.86,-19.65,11.2,9.0,.55,1.45,10))
-        # A hatch open to the right allows lifting the CSI latch and guiding the flex.
-        j1_y = 6.52
-        cut(30,j1_y,14.2,12.4,.75)
-        # Open the middle of the CSI window for a fingertip while retaining the corner boss.
-        cut(37.0,j1_y,24.0,16.6,8.25)
+        # Uniform camera opening centred on the 22-way FFC. Preserve the header web.
+        op('cut',pad(28.4,6.52,18.0,13.9,.45,-1,10))
         from details import buttons, face_details
         buttons(op,pad)
         face_details(op,poly,pad)
