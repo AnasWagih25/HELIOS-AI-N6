@@ -8,6 +8,8 @@
 | :---: | :---: |
 | ![Helios top assembly](images/assembled-top.png) | ![Helios bottom assembly](images/assembled-bottom.png) |
 
+**Compact hardware release** · Board 42acbbf6 · Datasheet Rev 02 · 157 placements across both faces.
+
 ## What Helios does
 
 Helios brings an STM32N657 with its Neural-ART accelerator, a two-lane MIPI CSI-2 camera input, and a parallel RGB display interface onto a compact eight-layer board. It is designed for camera capture, local inference, and live preview. The target camera is the ST B-CAMS-IMX module with the Sony IMX335. The target display is the Adafruit 1680 800 × 480 panel.
@@ -17,7 +19,7 @@ IMX335 camera ── CSI-2 ──> STM32N657 ── RGB565 ──> LCD
                                │
                                ├── Neural-ART inference
                                ├── Shared octal XSPI ──> NOR flash + PSRAM
-                               └── USB HS / microSD / audio / sensors
+                               └── USB HS / PDM microphone / motion sensors
 ```
 
 | Subsystem | Design |
@@ -25,22 +27,22 @@ IMX335 camera ── CSI-2 ──> STM32N657 ── RGB565 ──> LCD
 | Processor | STM32N657I0H3Q · Arm Cortex-M55 · Neural-ART accelerator |
 | Memory | 256 Mbit boot NOR and 512 Mbit PSRAM on shared octal XSPI |
 | Camera | Two CSI-2 data lanes and clock on J1 |
-| Display | RGB565 on J2 with TPS61165 LED boost backlight, programmed by 5 Ω R37 |
-| Connectivity | USB-C USB 2.0 HS, microSD, SWD and GPIO expansion |
-| Audio and sensing | TLV320AIC3256 codec, stereo jack, digital microphone, IMU and magnetometer |
-| PCB | Approx. 67.1 × 34.8 mm · 8-layer FR-4 · 1.6 mm · ENIG |
+| Display | RGB565 on J2 with TPS923610 protected LED boost backlight, programmed by 5 Ω R37 |
+| Connectivity | USB-C USB 2.0 HS, SWD and GPIO expansion |
+| Audio and sensing | MP34DT05 digital microphone, IMU and magnetometer |
+| PCB | 57.00 × 35.00 mm · 8-layer FR-4 · 1.6 mm · ENIG |
 
 ## Assembly and construction
 
 <p align="center"><img src="images/exploded-assembly.png" alt="Exploded Helios assembly showing the PCB and component groups" width="680"></p>
 
-The assembly views come from the final datasheet. The exploded views show how the PCB, ICs, and connectors fit together. See the datasheet for mechanical drawings, connector orientation, and schematic context. [Component-level exploded view](images/exploded-packages.png)
+The assembly views come from the Rev 02 datasheet. The exploded views show how the PCB, ICs, and connectors fit together. See the datasheet for mechanical drawings, connector orientation, and schematic context. [Component-level exploded view](images/exploded-packages.png)
 
 ## Printable enclosure
 
-<a href="enclosure/"><img src="enclosure/renders/Helios-sunrise-single-colour.png" alt="Helios enclosure with a raised sunrise on the LCD service cover" width="580"></a>
+<a href="enclosure/"><img src="enclosure/renders/assembly.png" alt="Two-piece Helios enclosure with shooting-star vents" width="580"></a>
 
-The 76 × 46 mm chassis accepts a passive lid or an external 25 mm fan lid. Separate service covers give access to both ribbon latches with the PCB installed. [Print files, renders and assembly guide](enclosure/)
+The 64 × 43 × 16.8 mm case prints in two parts. Upper and lower service openings expose the camera and LCD latches, while four M1.6 through-bolts locate the board. [Print files, renders and assembly guide](enclosure/)
 
 ## Project files
 

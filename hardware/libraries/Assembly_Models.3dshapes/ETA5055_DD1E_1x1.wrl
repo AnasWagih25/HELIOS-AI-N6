@@ -1,0 +1,23 @@
+#VRML V2.0 utf8
+# ETA5055 DD1E approximate package envelope from ETA5055 Rev 2.1; contacts are schematic representations.
+Transform { translation 0.0000000 0.0000000 0.0846457
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.15 0.15 0.16 } }
+  geometry Box { size 0.3937008 0.3937008 0.1456693 } } ] }
+Transform { translation -0.1372047 0.1488189 0.0094488
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.69 0.66 } }
+  geometry Box { size 0.1102362 0.0964567 0.0188976 } } ] }
+Transform { translation -0.1372047 -0.1488189 0.0094488
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.69 0.66 } }
+  geometry Box { size 0.1102362 0.0964567 0.0188976 } } ] }
+Transform { translation 0.1372047 -0.1488189 0.0094488
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.69 0.66 } }
+  geometry Box { size 0.1102362 0.0964567 0.0188976 } } ] }
+Transform { translation 0.1372047 0.1488189 0.0094488
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.69 0.66 } }
+  geometry Box { size 0.1102362 0.0964567 0.0188976 } } ] }
+Transform { translation 0.0000000 0.0000000 0.0082677
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.7 0.69 0.66 } }
+  geometry Box { size 0.1062992 0.1062992 0.0165354 } } ] }
+Transform { translation -0.1220472 0.1220472 0.1515748
+  children [ Shape { appearance Appearance { material Material { diffuseColor 0.4 0.4 0.4 } }
+  geometry Sphere { radius 0.0177165 } } ] }

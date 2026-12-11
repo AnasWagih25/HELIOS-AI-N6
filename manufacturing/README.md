@@ -1,15 +1,10 @@
-# Manufacturing and assembly
+# Helios AI N6 · Fabrication and assembly
 
-Use the files in this folder as a matched set.
+KiCad source revision 42acbbf6. The three upload files describe the 57.00 × 35.00 mm board with TDK TFM252012ALVA4R7MTAA at L6 and Stackpole CSRT1206FT5R00 at R37. Both are fitted. The board assembly contains 157 parts, including U2. The LCD panel and camera module are external accessories.
 
-| Upload | File |
-| --- | --- |
-| PCB | [Gerber and drill archive](Helios-AI-N6-Gerbers-and-drills.zip) |
-| BOM | [Helios-JLCPCB-BOM.csv](Helios-JLCPCB-BOM.csv) |
-| Placement | [Helios-JLCPCB-CPL.csv](Helios-JLCPCB-CPL.csv) |
+## Upload sequence
 
-Select 8-layer FR-4, 1.6 mm, ENIG, controlled impedance, and two-sided Standard Assembly. The CPL contains 105 top and 74 bottom placements. The board uses 0.40 mm through vias with 0.20 mm drills. The project sets 0.09 mm minimum trace and clearance.
-
-Confirm the production stack with the fabricator. The nominal layer copper thicknesses are 35/15.2/15.2/15.2/15.2/15.2/15.2/35 µm from the top. Nominal interlayer dielectric thicknesses are 0.0994/0.1000/0.3568/0.3000/0.3568/0.1000/0.0994 mm. Targets are 90 Ω differential USB, 100 Ω differential CSI, and nominal 50 Ω single-ended SD and XSPI.
-
-Match all items before payment. U4 APS51208N-OBR-BD and J4 SJ2-35813A-SMT-TR require exact manufacturer part matching. Check pin A1 of U2/U3/U4, pin 1 of U20, diode and LED polarity, and connector orientation in the supplier preview. For the first article, measure startup and shutdown sequencing, test USB on both plug orientations, and test the camera with the intended flex at the target lane rate.
+1. **PCB file:** upload `Helios-AI-N6-Gerbers-and-drills.zip` as one file. Select five single boards, eight-layer FR-4, 1.6 mm, 1 oz outer and 0.5 oz inner copper, ENIG, black mask and white silk. Select the 0.20 mm minimum drill option for the 0.40 mm via lands. Match the filled/capped treatment at solderable via-in-pad locations to the Gerber mask openings. Request final production-file confirmation.
+2. **Controlled impedance:** select JLC08161H-3313 and ±10% (±5 Ω for 50 Ω). The seven dielectric spacings from top to bottom are 0.0994 / 0.1000 / 0.3568 / 0.3000 / 0.3568 / 0.1000 / 0.0994 mm. The supplier stack drawing uses 0.1164 + 0.1240 + 0.1164 mm for each 0.3568 mm prepreg group. Supply the targets in the impedance requirements: USB differential 90 Ω, CSI differential 100 Ω and XSPI single-ended 50 Ω. Ask CAM to confirm the applicable traces and reference layers against the submitted copper.
+3. **PCB Assembly:** select Standard, both sides, five assembled pieces. Upload `Helios-JLCPCB-BOM.csv` to BOM and `Helios-JLCPCB-CPL.csv` to CPL/Pick-and-Place. Each file describes a single board. Check sourcing and availability for every BOM line before confirming an order.
+4. **Supplier preview:** expect 97 top and 60 bottom placements. Verify the U2 BGA A1, the memory BGAs, both ribbon connector mating directions, USB-C, polarized devices and the bottom-side preview against the board. Confirm each missing component has been sourced and allocated to all five boards before paying.
