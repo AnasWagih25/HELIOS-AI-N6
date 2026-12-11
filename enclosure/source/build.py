@@ -36,19 +36,26 @@ def scene(lid):
         cut(-2.50,13.82,41.11,4.15,.42)
         # Side-entry JST PH mates toward the negative-Y rail in print coordinates.
         # Keep the exterior roof continuous above CN2.
-        op('cut',pad(-16.86,-19.65,9.8,5.8,.45,2,9))
+        op('cut',pad(-16.86,-19.65,11.2,9.0,.55,1.45,10))
         # A hatch open to the right allows lifting the CSI latch and guiding the flex.
-        cut(29.5,5.2,18,17,1.8)
+        cut(30,6.52,14.2,14.2,.65)
+        # Open the middle of the CSI window for a fingertip while retaining the corner boss.
+        cut(33.9,5.25,25.0,16.8,8.35)
         from details import buttons, face_details
         buttons(op,pad)
         face_details(op,poly,pad)
         cut(17.1,4.1,2.5,3.1,1.1)
     else:
-        cut(28.0,-0.69,25,25.8,1.8)
+        cut(30,-.69,18.6,25.4,.8)
+        # The middle of the LCD latch can be approached from the open end.
+        cut(33,-.69,25,16.8,8.35)
         cut(-17,13.2,11,7.0,1.5)
         cut(5.9,-9.9,13,6.0,1.3)
         for j in range(3):cut(-7.8+j*4,1.3,1.7,11,0.8)
-    ops.append('  | color('+('0.89,0.49,0.19' if lid else '0.15,0.21,0.27')+')')
+    # Preserve the side-entry USB shoulder corridor on both assembled halves.
+    # The left edge is open between the two face plates.
+    op('cut',pad(-32,0,12,14.5,.35,3.0,10) if lid else pad(-32,0,12,14.5,.35,5.8,14))
+    ops.append('  | color('+('0.43,0.22,0.65' if lid else '0.055,0.05,0.07')+')')
     return '\n'.join(ops)+'\n'
 if __name__=='__main__':
     args=argparse.ArgumentParser();args.add_argument('--sculta',default='sculta');cli=args.parse_args().sculta
