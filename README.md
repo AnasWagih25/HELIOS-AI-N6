@@ -8,7 +8,7 @@
 | :---: | :---: |
 | ![Helios top assembly](images/assembled-top.png) | ![Helios bottom assembly](images/assembled-bottom.png) |
 
-**Compact hardware release** · Board 175240c4 · Datasheet Rev 04 · 157 placements across both faces.
+**Compact hardware release** · Board 175240c4 · Datasheet Rev 05 · 157 placements across both faces.
 
 ## What Helios does
 
