@@ -1,30 +1,43 @@
-# Helios shooting-star enclosure
+# Helios AI N6 enclosure
 
-![Assembled two-piece enclosure](renders/assembly.png)
+![Released case with the Helios board installed](renders/case.png)
 
-An open-sided cradle and engraved canopy for the 57 × 35 mm PCB. Two curved-ended rails protect the long edges. The front and rear service openings follow the two ribbon latches on opposite PCB faces. The star and its two trails pass through the lid. Both halves can use the same spool.
+A two-piece case for the 57 × 35 mm Helios. The lid carries two flexible button arms, cut-through lettering, separate header windows and a side entrance for the battery lead. The narrow camera ribbon enters above the board and the wide display ribbon enters below it.
 
-## Print and assemble
+## What to print
 
-1. Print [one cradle](print/cradle.stl) and [one canopy](print/canopy.stl) at 100%, millimetres. Each STL is oriented exterior down. Start with PLA or PETG, a 0.4 mm nozzle, 0.2 mm layers, three perimeters and no supports. The nominal solid volume of both halves is 11.75 cm³, about 15 g in solid PLA before slicer allowances.
-2. Place four M1.6 × 20 mm machine screws through the cradle from the exterior. Lower the unpowered board onto the four tapered supports, with USB-C at the open end opposite the ribbon notches. Use the front-side battery connector and the underside debug connector to distinguish faces. Fit or remove the LCD ribbon from below before tightening the lid.
-3. Lower the canopy, aligning the small microphone opening and the two switch openings. Fit four M1.6 nuts; tighten evenly until the board is retained. Check the flex latches and USB cable with the actual mating parts. Use a nonconductive tool through the button openings if needed. Disconnect power before changing ribbons.
+| Quantity | File | Orientation |
+| --- | --- | --- |
+| 1 | [Canopy STL](print/canopy.stl) | Exterior lettering against the build plate |
+| 1 | [Cradle STL](print/cradle.stl) | Flat exterior against the build plate |
 
-| Dimension | Nominal |
-|---|---:|
-| Assembled plastic envelope | 64 × 43 × 16.8 mm |
-| Hole centres | 51.95 × 31.15 mm |
-| Printed screw bores / board drills | 2.00 / 1.80 mm |
-| Lower / upper clearance from PCB surface to plate | 4.6 / 6.6 mm |
-| Face thickness | 2.0 mm |
-| Minimum nominal PCB edge to inside of long rail | 0.65 mm |
+Use millimetres and 100% scale. If you already have the cradle for the 57 × 35 mm release, print only the canopy. Start with PETG, a 0.4 mm nozzle, 0.20 mm layers and three perimeters. Inspect the first layer in the slicer. Both button slots and the small stencil letters must remain open. Keep support out of the flexure slots. The nominal outer dimensions are 64 × 43 × 16.8 mm.
 
-The long top slots expose both GPIO rows. The upper ribbon notch serves J1; the wider lower notch serves J2. Bottom service windows expose CN1 and J5. The enclosure protects a bare board with optional plug-in cables; the battery, camera module and display panel mount externally.
+## Assembly
 
-## CAD and fit evidence
+1. Gather four M1.6 × 20 mm machine screws and four M1.6 nuts. With power disconnected, pass the screws through the cradle from below.
+2. Lower the PCB onto the four supports. The slim camera connector J1 and battery connector CN2 face up. The wide display connector J2 faces the cradle. Align all four holes before placing the lid.
+3. Feed the display flex through the underside service opening and the camera flex through the upper opening. Open each latch, seat the flex squarely with the contacts oriented for its connector, then close the latch. Leave slack for servicing.
+4. Lower the canopy and fit the nuts. Tighten evenly until retained. Check for PCB bow and for button preload. Insert the battery lead horizontally through the side opening; verify lead polarity against CN2 pin 1 (VBAT) and pin 2 (GND).
 
-[Assembled STEP](cad/assembly.step) · [Canopy interior](renders/canopy-inside.png) · [Cradle interior](renders/cradle-inside.png) · [Fit check](fit.json)
+![Upper header and press tips](renders/top.png)
 
-Run `python3 source/build.py --sculta /path/to/sculta` from a checkout with Sculta 0.4.6 installed. The executable also accepts the supplied .sculta sources directly. Use the individual STLs for slicing; the STEP shows the assembled orientation including the board gap.
+## Operating the buttons
 
-The nominal collision check compared meshes from the final KiCad assembly with both printed solids. Some component bodies are package envelopes. The check excludes mating plugs, flex bending, printer shrinkage, and hardware tolerance stacks. Physical fit and thermal testing are pending.
+With USB-C on your left and the lettering upright, **press the left end of the upper arm beside RESET** to assert the MCU reset. **Press the right end of the lower arm beside USER** for the application input. The labeled areas belong to the fixed lid. Each moving tip pushes its switch through a tapered internal boss. USER behavior is defined by the installed firmware.
+
+On the first print, disconnect power and use a continuity meter across each switch’s normally open contacts. Both must be open at rest. Press either arm, verify closure, then release and verify it opens again while the other switch stays open. The modeled gap is 0.31 mm before contact and the travel stop has 0.70 mm nominal clearance. Actual feel depends on print dimensions and screw tension.
+
+[Button close-up](renders/legends.png) · [Battery entrance](renders/battery-side.png) · [Inside the lid](renders/canopy-inside.png) · [Inside the cradle](renders/cradle-inside.png)
+
+## Designing a different case
+
+Use the [board profile and feature coordinates](../docs/mechanical/), the [two-piece STEP assembly](cad/assembly.step) and the [hardware datasheet](../docs/Helios-AI-N6-Datasheet.pdf). Hole centres are 51.95 × 31.15 mm apart. PCB drills are Ø1.80 mm; printed case bores are Ø2.00 mm. The upper header window is 30.95 × 4.15 mm, the lower one 41.11 × 4.15 mm, and the side opening for CN2 is 9.80 mm wide.
+
+The [static fit report](fit.json) records zero mesh intersections across 157 fitted references at rest. Cable and finger movement, fatigue life and thermal behavior require physical tests. The camera, display and battery mount externally.
+
+Rebuild using Sculta 0.4.6 and Python 3 from this directory:
+
+```sh
+python3 source/build.py --sculta /path/to/sculta
+```

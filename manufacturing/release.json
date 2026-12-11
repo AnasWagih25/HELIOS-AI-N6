@@ -1,6 +1,6 @@
 {
   "board_sha256": "42acbbf6af0348f3f5f5c21e9d6b783c48ea619bbdee54277c306623cd4b4f1d",
-  "datasheet_revision": "02",
+  "datasheet_revision": "03",
   "kicad": "10.0.5",
   "source_sha256": {
     "01-STM32N6.kicad_sch": "9639f2e505e4e6aeb98c9e9badda4a3905713d875fd23d33ea7df98fe203daf6",

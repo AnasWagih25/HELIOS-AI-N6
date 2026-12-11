@@ -8,7 +8,7 @@
 | :---: | :---: |
 | ![Helios top assembly](images/assembled-top.png) | ![Helios bottom assembly](images/assembled-bottom.png) |
 
-**Compact hardware release** · Board 42acbbf6 · Datasheet Rev 02 · 157 placements across both faces.
+**Compact hardware release** · Board 42acbbf6 · Datasheet Rev 03 · 157 placements across both faces.
 
 ## What Helios does
 
@@ -36,13 +36,13 @@ IMX335 camera ── CSI-2 ──> STM32N657 ── RGB565 ──> LCD
 
 <p align="center"><img src="images/exploded-assembly.png" alt="Exploded Helios assembly showing the PCB and component groups" width="680"></p>
 
-The assembly views come from the Rev 02 datasheet. The exploded views show how the PCB, ICs, and connectors fit together. See the datasheet for mechanical drawings, connector orientation, and schematic context. [Component-level exploded view](images/exploded-packages.png)
+The exploded views show how the PCB, ICs, and connectors fit together. See the datasheet for mechanical drawings, connector orientation, and schematic context. [Component-level exploded view](images/exploded-packages.png)
 
 ## Printable enclosure
 
-<a href="enclosure/"><img src="enclosure/renders/assembly.png" alt="Two-piece Helios enclosure with shooting-star vents" width="580"></a>
+<a href="enclosure/"><img src="enclosure/renders/case.png" alt="Helios enclosure with two integral button arms and cut-through lettering" width="580"></a>
 
-The 64 × 43 × 16.8 mm case prints in two parts. Upper and lower service openings expose the camera and LCD latches, while four M1.6 through-bolts locate the board. [Print files, renders and assembly guide](enclosure/)
+The 64 × 43 × 16.8 mm case prints in two parts. Integral arms press RESET and USER, and a side opening accepts the battery lead. Upper and lower service openings expose the camera and LCD latches, while four M1.6 through-bolts locate the board. [Print files, renders and assembly guide](enclosure/)
 
 ## Project files
 
@@ -50,7 +50,7 @@ The 64 × 43 × 16.8 mm case prints in two parts. Upper and lower service openin
 | --- | --- |
 | [enclosure/](enclosure/) | Printable case, mechanical CAD, editable scene, renders and fit inspection |
 | [hardware/](hardware/) | KiCad PCB, six schematic sheets, project rules and local CAD libraries |
-| [docs/](docs/) | Illustrated datasheet and schematic PDF exported from the released source |
+| [docs/](docs/) | Hardware datasheet, schematic PDF and enclosure-design coordinates |
 | [images/](images/) | Transparent assembly views |
 | [manufacturing/](manufacturing/) | Gerber and drill ZIP, BOM, placement CSV and order notes |
 
