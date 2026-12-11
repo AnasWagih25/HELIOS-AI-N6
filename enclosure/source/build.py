@@ -38,9 +38,10 @@ def scene(lid):
         # Keep the exterior roof continuous above CN2.
         op('cut',pad(-16.86,-19.65,11.2,9.0,.55,1.45,10))
         # A hatch open to the right allows lifting the CSI latch and guiding the flex.
-        cut(30,6.52,14.2,14.2,.65)
+        j1_y = 6.52
+        cut(30,j1_y,14.2,12.4,.75)
         # Open the middle of the CSI window for a fingertip while retaining the corner boss.
-        cut(33.9,5.25,25.0,16.8,8.35)
+        cut(37.0,j1_y,24.0,16.6,8.25)
         from details import buttons, face_details
         buttons(op,pad)
         face_details(op,poly,pad)

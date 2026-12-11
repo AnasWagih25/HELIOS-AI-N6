@@ -11,7 +11,7 @@ A two-piece case for the 57 × 35 mm Helios. The lid carries two flexible button
 | 1 | [Canopy STL](print/canopy.stl) | Exterior lettering against the build plate |
 | 1 | [Cradle STL](print/cradle.stl) | Flat exterior against the build plate |
 
-Use millimetres and 100% scale. Print both updated halves for the close-fitting ribbon windows. The gallery shows a purple canopy and a black cradle. Start with PETG, a 0.4 mm nozzle, 0.20 mm layers and three perimeters. Inspect the first layer in the slicer. Both button slots and the small stencil letters must remain open. Keep support out of the flexure slots. The nominal outer dimensions are 64 × 43 × 16.8 mm.
+Use millimetres and 100% scale. If you printed the black cradle from revision c60732c, only the purple canopy needs reprinting. The gallery shows a purple canopy and a black cradle. Start with PETG, a 0.4 mm nozzle, 0.20 mm layers and three perimeters. Inspect the first layer in the slicer. Both button slots and the small stencil letters must remain open. Keep support out of the flexure slots. The nominal outer dimensions are 64 × 43 × 16.8 mm.
 
 ## Assembly
 
@@ -44,7 +44,7 @@ Use the [board profile and feature coordinates](../docs/mechanical/), the [two-p
 
 The USB end is open between the face plates. A 13.50 × 7.50 mm rectangular gauge clears the case up to the socket face. The battery entry clears a 9.00 × 6.50 mm gauge up to the JST header, with more than 8 mm of straight travel outside the mouth. Cable overmoulds and strain reliefs vary.
 
-Approach the centre of the camera latch from above and slightly from the open right edge. Turn the board over and approach the centre of the LCD latch from the open end of the underside recess. Lift the actuator with a fingernail, slide the flex parallel to the PCB and press the bar closed evenly. The [case fit report](fit.json) records clearance for a 16 mm diameter gauge following each angled approach, 5.50 mm above the PCB for the camera latch and 6.00 mm below for the LCD. All 157 fitted component meshes clear the case at rest. These are CAD checks. Verify seating, latch feel and print shrinkage with your cables on a first print.
+Approach the centre of the camera latch from the open right edge, angling your fingertip toward the middle of the bar. Turn the board over and approach the centre of the LCD latch from the open end of the underside recess. Lift the actuator with a fingernail, slide the flex parallel to the PCB and press the bar closed evenly. The [case fit report](fit.json) records clearance for a 16 mm diameter gauge following each angled approach, 5.50 mm above the PCB for the camera latch and 6.00 mm below for the LCD. All 157 fitted component meshes clear the case at rest. These are CAD checks. Verify seating, latch feel and print shrinkage with your cables on a first print.
 
 [USB end](renders/usb-end.png) · [Battery entry](renders/battery-side.png) · [Camera latch](renders/camera-service.png) · [LCD latch](renders/display-service.png) · [Underside](renders/underside.png)
 

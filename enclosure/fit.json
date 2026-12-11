@@ -828,8 +828,8 @@
       "gauge": "CSI centre fingertip approach",
       "shape": "cylinder",
       "centre_mm": [
-        26.9,
-        -5.25,
+        27.0,
+        -5.8,
         17.1
       ],
       "size_mm": [
@@ -838,7 +838,7 @@
         15.8
       ],
       "case_hits": [],
-      "dx_per_dz": 0.55,
+      "dx_per_dz": 1.55,
       "pivot_z_mm": 9.2
     },
     {
@@ -928,8 +928,8 @@
       "reference": "J1",
       "gauge": "round",
       "center_mm": [
-        26.9,
-        -5.25,
+        27.0,
+        -5.8,
         17.1
       ],
       "size_mm": [
@@ -955,8 +955,31 @@
       "other_component_hits": []
     }
   ],
+  "camera_rounded_fingertip_sweep": {
+    "diameter_mm": 16,
+    "end_centre_mm": [
+      33.2,
+      -6.52,
+      14.2
+    ],
+    "start_offset_from_end_mm": [
+      14,
+      0,
+      8
+    ],
+    "contact_refs": [
+      "J1"
+    ],
+    "case_and_other_board_hits": []
+  },
+  "camera_mount_clearance": {
+    "nearest_mount": "MH3",
+    "centre_to_recess_mm": 2.855,
+    "bore_edge_to_recess_mm": 1.855,
+    "boss_outer_edge_to_recess_mm": 0.305
+  },
   "print_sha256": {
-    "canopy.stl": "1103e7f31df775c6cdeab6f5a00a2bfbd1e195642ef8cc9c3250a63aad7340e7",
+    "canopy.stl": "b342f9b8bb34956bf974256b10f77ed269361def50c83e446d0e98fd3ba52eea",
     "cradle.stl": "07a419267c678d5a35c0d0cf4ab4e8112aad9421a8b3dd3c28af9e435f2aab97"
   }
 }
