@@ -1,15 +1,15 @@
 {
-  "board_sha256": "175240c45c6c7e2f7a5d33a7c635ec8fc59949311f9756f090e3f2ec9e8e4ed6",
-  "datasheet_revision": "08",
+  "board_sha256": "96686d6c1d3828109c8b0922a1071d3904ca41d061005254260d84cd028fcedc",
+  "datasheet_revision": "09",
   "kicad": "10.0.5",
   "source_sha256": {
-    "01-STM32N6.kicad_sch": "9639f2e505e4e6aeb98c9e9badda4a3905713d875fd23d33ea7df98fe203daf6",
-    "02-Camera-and-Connectors.kicad_sch": "b7da01378995803b0e2508c9e581e9d49202eac576c2b10c37c3aca1280f2d9e",
+    "01-STM32N6.kicad_sch": "7f966cb88a83f7ceb9843fa3cd4227e35b6d2f8b52aefd47f6007c6a0334b411",
+    "02-Camera-and-Connectors.kicad_sch": "c782e65911b60fcab96fc116b51a80f80f0066314a12b50eeb160d481dc4125d",
     "03-Power.kicad_sch": "7fbec23736cc3ef153ad7d110145a113e18f90fedc031c7d4c5f9fe4c1102674",
     "04-Sensors-and-Controls.kicad_sch": "54dd71e55b54ac882bd60088aaf17d62950bd48a35af4c4df8ba4b5114b3c879",
     "05-Audio-and-Expansion.kicad_sch": "9f47d9ec675ddfb862d9a811014448629d6b74e63761690894f868086ac8fe94",
     "Helios AI N6 - Final.kicad_dru": "1d0b39fc77d404cb04f4711655e2384ce16d0973e8f73bc3820fd5ae261aa8c0",
-    "Helios AI N6 - Final.kicad_pcb": "175240c45c6c7e2f7a5d33a7c635ec8fc59949311f9756f090e3f2ec9e8e4ed6",
+    "Helios AI N6 - Final.kicad_pcb": "96686d6c1d3828109c8b0922a1071d3904ca41d061005254260d84cd028fcedc",
     "Helios AI N6 - Final.kicad_pro": "f0a737d86478d0cf2acf276e6a295e09925a5434828f382be72dee657c2ca100",
     "Helios AI N6 - Final.kicad_sch": "448e07079aaf7a8ad2ec6fe824e71b09a1f44e0fb659d37ddf5101d7eb41d889",
     "fp-lib-table": "8e3961a5de8ea59c1741c4896fde4f16bc4e811800933f66dc8005584e082adf",
@@ -17,31 +17,18 @@
     "sym-lib-table": "bfa9c5b27f846bba7bc6d5f9a30e94af3ce001dd6e6e72d205b8ae9461548348"
   },
   "manufacturing_sha256": {
-    "Helios-AI-N6-Gerbers-and-drills.zip": "d7b86bffe261ced95d99c3f1fbc8a82b75f3e24bf1d7caadeedeb80a285f390a",
-    "Helios-JLCPCB-BOM.csv": "972368c10ff558306d5ec1d77aba46bd46f6a8c6b9d24f3645f4147c4d5c30ae",
-    "Helios-JLCPCB-CPL.csv": "3a697f1b37ee646969783e67933a7cefa50bce73468802f8b8fe7a66c92bd9fd"
+    "Helios-JLCPCB-BOM.csv": "1d3a280a647aafe55e86b491f6b1cbe98d3663e5e9785bef1b1f47cadbd1bbb4",
+    "Helios-JLCPCB-CPL.csv": "6833ba1fe91de1bf7803cbcb94ba5da5d2bb0ab6450159afab41d9b2ec65e970",
+    "Helios-AI-N6-Gerbers-and-drills.zip": "ea42049d4d9032aeb6f9851751b92c7cd8b61e806ae1fb7cac5fa741209f119a"
   },
   "placements": {
     "top": 97,
-    "bottom": 60
+    "bottom": 61
   },
   "checks": {
     "DRC": 0,
     "ERC": 0,
     "opens": 0,
     "schematic_parity": 0
-  },
-  "imu_address_change": {
-    "reference": "U18",
-    "pad": "1",
-    "previous_net": "GND",
-    "released_net": "VDD3V3",
-    "address_7_bit": "0x6B",
-    "strap_verified_in": [
-      "schematic netlist",
-      "PCB",
-      "IPC-D-356 in fabrication ZIP"
-    ],
-    "other_component_pin_net_changes": 0
   }
 }

@@ -1,0 +1,48 @@
+{
+  "board_sha256": "96686d6c1d3828109c8b0922a1071d3904ca41d061005254260d84cd028fcedc",
+  "method": "2D quasi-static odd-mode cross-section calculation on nominal JLC08161H-3313 materials; output is differential ohms. Equivalent symmetric cross-sections, ideal continuous reference planes. Connector, filters, via discontinuities, cable, package and fabrication variation are outside this model.",
+  "profiles": [
+    {
+      "section": "In2 / In5 main",
+      "width_mm": 0.095,
+      "edge_gap_mm": 0.115,
+      "grid_2um_ohm": 94.2,
+      "grid_1_5um_ohm": 94.94
+    },
+    {
+      "section": "In2 MCU approach",
+      "width_mm": 0.095,
+      "edge_gap_mm": 0.156,
+      "grid_2um_ohm": 99.57,
+      "grid_1_5um_ohm": 100.26
+    },
+    {
+      "section": "In5 clock",
+      "width_mm": 0.0925,
+      "edge_gap_mm": 0.1075,
+      "grid_2um_ohm": 93.76,
+      "grid_1_5um_ohm": 94.31
+    },
+    {
+      "section": "outer coupled trunk",
+      "width_mm": 0.1,
+      "edge_gap_mm": 0.1083,
+      "grid_2um_ohm": 96.8,
+      "grid_1_5um_ohm": 97.43
+    },
+    {
+      "section": "J1 D1 launch A",
+      "width_mm": 0.1375,
+      "edge_gap_mm": 0.287,
+      "grid_2um_ohm": 100.43,
+      "grid_1_5um_ohm": 101.04
+    },
+    {
+      "section": "J1 D1 launch B",
+      "width_mm": 0.1425,
+      "edge_gap_mm": 0.358,
+      "grid_2um_ohm": 100.6,
+      "grid_1_5um_ohm": 101.13
+    }
+  ]
+}

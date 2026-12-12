@@ -8,7 +8,7 @@
 | :---: | :---: |
 | ![Helios top assembly](images/assembled-top.png) | ![Helios bottom assembly](images/assembled-bottom.png) |
 
-**Compact hardware release** · Board 175240c4 · Datasheet Rev 08 · 157 placements across both faces.
+**Compact hardware release** · Board 96686d6c · Datasheet Rev 09 · 158 placements across both faces.
 
 ## What Helios does
 
@@ -31,6 +31,8 @@ IMX335 camera ── CSI-2 ──> STM32N657 ── RGB565 ──> LCD
 | Connectivity | USB-C USB 2.0 HS, SWD and GPIO expansion |
 | Audio and sensing | MP34DT05 digital microphone, IMU and magnetometer |
 | PCB | 57.00 × 35.00 mm · 8-layer FR-4 · 1.6 mm · ENIG |
+
+The camera and display flexes both enter from the right edge. BOOT0 has a 10 kΩ pull-down at R40. Complete camera paths use four vias per clock leg, three per D0 leg and four per D1 leg. [Camera routing and impedance review](manufacturing/verification/CAMERA-REVIEW.md)
 
 ## Assembly and construction
 

@@ -1,0 +1,61 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T01:35:22",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/f40bb615-e4db-5790-a270-fbc8b1e60456",
+            "violations": []
+        },
+        {
+            "path": "/1   STM32N6/",
+            "uuid_path": "/f40bb615-e4db-5790-a270-fbc8b1e60456/d29af6c1-a3d5-5ed6-a250-a9d371a3f69f",
+            "violations": []
+        },
+        {
+            "path": "/2   Camera & Connectors/",
+            "uuid_path": "/f40bb615-e4db-5790-a270-fbc8b1e60456/dc1e5f26-2cc0-5246-83dc-eb714dce001d",
+            "violations": []
+        },
+        {
+            "path": "/3   Power/",
+            "uuid_path": "/f40bb615-e4db-5790-a270-fbc8b1e60456/621f3609-813a-573c-bb87-223b6bd4d856",
+            "violations": []
+        },
+        {
+            "path": "/4   Sensors & Controls/",
+            "uuid_path": "/f40bb615-e4db-5790-a270-fbc8b1e60456/0f10da00-5689-53ca-9aed-78523b313392",
+            "violations": []
+        },
+        {
+            "path": "/5   Audio & Expansion/",
+            "uuid_path": "/f40bb615-e4db-5790-a270-fbc8b1e60456/55a48cd9-0145-51f1-a2ec-e166373a146b",
+            "violations": []
+        }
+    ],
+    "source": "Helios AI N6 - Final.kicad_sch"
+}

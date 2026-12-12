@@ -1,0 +1,67 @@
+{
+  "board": "96686d6c1d3828109c8b0922a1071d3904ca41d061005254260d84cd028fcedc",
+  "sources": {
+    "Helios AI N6 - Final.kicad_pcb": "96686d6c1d3828109c8b0922a1071d3904ca41d061005254260d84cd028fcedc",
+    "03-Power.kicad_sch": "7fbec23736cc3ef153ad7d110145a113e18f90fedc031c7d4c5f9fe4c1102674",
+    "04-Sensors-and-Controls.kicad_sch": "54dd71e55b54ac882bd60088aaf17d62950bd48a35af4c4df8ba4b5114b3c879",
+    "02-Camera-and-Connectors.kicad_sch": "c782e65911b60fcab96fc116b51a80f80f0066314a12b50eeb160d481dc4125d",
+    "Helios AI N6 - Final.kicad_sch": "448e07079aaf7a8ad2ec6fe824e71b09a1f44e0fb659d37ddf5101d7eb41d889",
+    "01-STM32N6.kicad_sch": "7f966cb88a83f7ceb9843fa3cd4227e35b6d2f8b52aefd47f6007c6a0334b411",
+    "05-Audio-and-Expansion.kicad_sch": "9f47d9ec675ddfb862d9a811014448629d6b74e63761690894f868086ac8fe94",
+    "Helios AI N6 - Final.kicad_pro": "f0a737d86478d0cf2acf276e6a295e09925a5434828f382be72dee657c2ca100",
+    "Helios AI N6 - Final.kicad_dru": "1d0b39fc77d404cb04f4711655e2384ce16d0973e8f73bc3820fd5ae261aa8c0"
+  },
+  "upload_files": {
+    "Helios-JLCPCB-BOM.csv": "1d3a280a647aafe55e86b491f6b1cbe98d3663e5e9785bef1b1f47cadbd1bbb4",
+    "Helios-JLCPCB-CPL.csv": "6833ba1fe91de1bf7803cbcb94ba5da5d2bb0ab6450159afab41d9b2ec65e970",
+    "Helios-AI-N6-Gerbers-and-drills.zip": "ea42049d4d9032aeb6f9851751b92c7cd8b61e806ae1fb7cac5fa741209f119a"
+  },
+  "members": {
+    "Helios AI N6 - Final-B_Cu.gbl": "d0dbeb21231192a46804b20852c4ee62c9fec23b1a6bfea728e1a897252a6673",
+    "Helios AI N6 - Final-B_Mask.gbs": "5da4e78d91c8430ff8bdbed5ec97dc84b3df5230d722347bc75ccd985c313521",
+    "Helios AI N6 - Final-B_Paste.gbp": "378d9f7b9da0c91a258b840e2290973c60ee418494e104e2369fe48905168eee",
+    "Helios AI N6 - Final-B_Silkscreen.gbo": "eff57adbfcb6fb713a429424a2c5e1e0d2dd0a1665b82ad145612671544c9d92",
+    "Helios AI N6 - Final-Edge_Cuts.gm1": "9f4238d83060708ebfd2d2e42d5ecd98c92cd8e80bcf8bc6b465e9a3a924c17c",
+    "Helios AI N6 - Final-F_Cu.gtl": "da252320dfc140edb55d20cc1bd06b7a15ebe15c787122c5ac1018ac94b27341",
+    "Helios AI N6 - Final-F_Mask.gts": "350ffa785b547b7df25b5519360ad6de0617b2340e2c3f85796c9f4fb1a3e7a7",
+    "Helios AI N6 - Final-F_Paste.gtp": "4a2eee0a0afbc327633d2c4ae810102c576184690aecdb612c6da0b5801e111e",
+    "Helios AI N6 - Final-F_Silkscreen.gto": "4a38bb1561592c089448688c88e88f5f909e1da25056170a22bbdb6e776bb438",
+    "Helios AI N6 - Final-In1_Cu.g1": "ff33c74af53c0b7e9a2367930e49d1d58a270a0bb900899e7ddf64ed47a97047",
+    "Helios AI N6 - Final-In2_Cu.g2": "af906e38654ad06d80dd27879b7cfd339f0e32a73d61be89206fbe600f832401",
+    "Helios AI N6 - Final-In3_Cu.g3": "6d9bfd46ea3dd377cb7d6f6921637e3ea444457682c61576200b1324291f93b7",
+    "Helios AI N6 - Final-In4_Cu.g4": "ca34e6fb30f498df17e0fbc9cd036c2d6f7d76d4b54f7716c8890d0932118dd0",
+    "Helios AI N6 - Final-In5_Cu.g5": "e7698f9d9acaf1ff355ec5f591e61c6b48b2b73ae0ebc541aac2d7bc59109c9e",
+    "Helios AI N6 - Final-In6_Cu.g6": "1b9de084ae073b3393eea264d2d41427597b9f64b0e5aaf5f7c42a251b0fe5a8",
+    "Helios AI N6 - Final-NPTH.drl": "3f8785a5f7a69b0c9efa4557f98dc860db0c605e39da704cd2cdbe891192253a",
+    "Helios AI N6 - Final-PTH.drl": "6a6fe943f13ee52b410d4b254a9bffa7bb0df43b0f83b7cb9bc6e5d3bd865d9a",
+    "Helios AI N6 - Final-job.gbrjob": "6971984a67fabea31bf8a7267c4aa1d45c2452a38a7f7d78aef62f01b0344aa4",
+    "Helios.d356": "17461d438bafc8efa51376fb1ee961f2d0355df62eca5f8afe29e7cd6172dc8e"
+  },
+  "bom_rows": 77,
+  "parts_per_board": 158,
+  "sides": {
+    "Top": 97,
+    "Bottom": 61
+  },
+  "through_vias": 650,
+  "excluded": [
+    "FH1",
+    "FID1",
+    "FID2",
+    "FID3",
+    "FID4",
+    "FID5",
+    "FID6",
+    "J5",
+    "MH1",
+    "MH2",
+    "MH3",
+    "MH4",
+    "NT1"
+  ],
+  "size_mm": [
+    57,
+    35
+  ],
+  "native_CPL": "Absolute Gerber origin, mm, top view, native angles modulo 360. Supplier library placement preview pending."
+}

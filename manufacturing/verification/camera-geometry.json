@@ -1,0 +1,71 @@
+{
+  "sha256": "96686d6c1d3828109c8b0922a1071d3904ca41d061005254260d84cd028fcedc",
+  "camera_pairs": {
+    "CLK": {
+      "P": {
+        "connector_to_filter_track_mm": 86.1847,
+        "vias": 2,
+        "track_mm_without_mate_within_0.5mm_on_same_layer": 8.792,
+        "mcu_to_filter_track_mm": 24.152,
+        "ground_via_distances_mm": [
+          0.953,
+          1.551
+        ]
+      },
+      "N": {
+        "connector_to_filter_track_mm": 86.1847,
+        "vias": 2,
+        "track_mm_without_mate_within_0.5mm_on_same_layer": 8.041,
+        "mcu_to_filter_track_mm": 24.152,
+        "ground_via_distances_mm": [
+          1.018,
+          1.454
+        ]
+      }
+    },
+    "D0": {
+      "P": {
+        "connector_to_filter_track_mm": 87.7632,
+        "vias": 2,
+        "track_mm_without_mate_within_0.5mm_on_same_layer": 15.755,
+        "mcu_to_filter_track_mm": 21.8368,
+        "ground_via_distances_mm": [
+          0.543,
+          1.54
+        ]
+      },
+      "N": {
+        "connector_to_filter_track_mm": 87.7632,
+        "vias": 2,
+        "track_mm_without_mate_within_0.5mm_on_same_layer": 15.574,
+        "mcu_to_filter_track_mm": 21.8368,
+        "ground_via_distances_mm": [
+          0.561,
+          0.744
+        ]
+      }
+    },
+    "D1": {
+      "P": {
+        "connector_to_filter_track_mm": 84.6534,
+        "vias": 2,
+        "track_mm_without_mate_within_0.5mm_on_same_layer": 0.868,
+        "mcu_to_filter_track_mm": 27.844,
+        "ground_via_distances_mm": [
+          0.75,
+          1.071
+        ]
+      },
+      "N": {
+        "connector_to_filter_track_mm": 84.6534,
+        "vias": 2,
+        "track_mm_without_mate_within_0.5mm_on_same_layer": 0.763,
+        "mcu_to_filter_track_mm": 27.844,
+        "ground_via_distances_mm": [
+          0.75,
+          0.754
+        ]
+      }
+    }
+  }
+}
